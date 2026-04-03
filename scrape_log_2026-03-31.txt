@@ -1,0 +1,36 @@
+============================================================
+SCRAPE RUN SUMMARY
+Date: 2026-03-31 | Mode: SWEEP | Platform: Indeed India
+============================================================
+
+PIPELINE COUNTS:
+  Total fetched                         : 226
+  Keep / Apply                         : 22
+  Borderline / Review                  : 56
+  Rejected                              : 148
+    Already applied (F1)               : 13
+    Status closed (F2)                 : 0
+    Domain OOS (F5/F6)                 : 46
+    Low authenticity (F9)              : 2
+  Total dropped                         : 148
+
+LOCATION BREAKDOWN (kept listings):
+  Other                         : 20
+  Remote                        : 2
+
+BRAND VALUE BREAKDOWN (kept listings):
+  Tier 1 (strong brand)             : 22
+  Tier 2 (medium brand)             : 0
+  Tier 3 (unknown brand)            : 0
+
+STIPEND FLAGS:
+  No stipend listed                 : 0
+
+NEXT STEP:
+  1. Open feed_2026-03-31.csv
+  2. Review review_2026-03-31.csv for manual verification
+  3. Paste Master Profile v1.2 into Claude (new chat)
+  4. Paste CSV contents (max 15 rows per batch)
+  Note: Track A/B now only affects sorting and review priority
+
+============================================================
